@@ -1,0 +1,5 @@
+xampp/
+*.exe
+*.bat
+.vscode/
+config.local.php
